@@ -10,6 +10,7 @@ class nxc_dbis_gwInfo {
 		return array(
 			'Name'      => 'NXC DIBS Redirect Gateway',
 			'Version'   => '1.0',
+			'Official status'   => 'Community Project',
 			'Author'    => 'SD / NXC International SA',
 			'Copyright' => 'Copyright &copy; 2010 <a href="http://nxc.no" target="blank">NXC Consulting</a>'
 		);
